@@ -1,21 +1,22 @@
 <!-- ============================================================
      GitHub profile README — enriquesl1102
      Pegar en: github.com/enriquesl1102/enriquesl1102/README.md (sustituye el contenido entero)
+     Subir también assets/banner.svg y assets/footer.svg al mismo repo
      ============================================================ -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0e4d64,100:00b4d8&height=180&section=header&text=Quique%20Sanz%20L%C3%B3pez&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Embedded%20%C2%B7%20Real-Time%20%C2%B7%20IoT%20%C2%B7%20Edge%20AI&descSize=16&descAlignY=58" width="100%"/>
+<img src="banner.svg" width="100%" alt="Quique Sanz López — Embedded / Real-Time / IoT / Edge AI"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=00B4D8&center=true&vCenter=true&width=720&lines=Electronic+Engineer+%C2%B7+Embedded+Systems;Bare-metal+%E2%86%92+RTOS+%E2%86%92+Hypervisors;RISC-V+%C2%B7+ESP32+%C2%B7+FreeRTOS+%C2%B7+Zephyr;Making+hardware+talk+to+each+other" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1200&color=E5383B&center=true&vCenter=true&width=720&lines=Electronic+Engineer+%C2%B7+Embedded+Systems;Bare-metal+%E2%86%92+RTOS+%E2%86%92+Hypervisors;RISC-V+%C2%B7+ESP32+%C2%B7+FreeRTOS+%C2%B7+Zephyr;Making+hardware+talk+to+each+other" alt="Typing SVG" />
 </a>
 
 <br/>
 
 <a href="https://www.linkedin.com/in/enrique-sanz-l%C3%B3pez-2423a8346/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://enriquesl1102.github.io/PortfolioPersonalRPG/"><img src="https://img.shields.io/badge/Portfolio-00B4D8?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-<img src="https://komarev.com/ghpvc/?username=enriquesl1102&style=for-the-badge&color=0e4d64&label=PROFILE+VIEWS"/>
+<a href="https://enriquesl1102.github.io/PortfolioPersonalRPG/"><img src="https://img.shields.io/badge/Portfolio-D00000?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+<img src="https://komarev.com/ghpvc/?username=enriquesl1102&style=for-the-badge&color=5c0a0a&label=PROFILE+VIEWS"/>
 
 </div>
 
@@ -203,6 +204,6 @@ Desktop app to view and annotate images: ROI selection by drag, cursor-centred z
 
 **💬 Open to talk about embedded, RTOS, IoT and real-time systems — feel free to reach out.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00b4d8,50:0e4d64,100:0d1117&height=110&section=footer" width="100%"/>
+<img src="footer.svg" width="100%"/>
 
 </div>
