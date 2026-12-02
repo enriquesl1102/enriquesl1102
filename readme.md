@@ -1,21 +1,20 @@
 <!-- ============================================================
      GitHub profile README — enriquesl1102
-     Pegar en: github.com/enriquesl1102/enriquesl1102/README.md
+     Pegar en: github.com/enriquesl1102/enriquesl1102/README.md (sustituye el contenido entero)
      ============================================================ -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0e4d64,100:00b4d8&height=180&section=header&text=Enrique%20(Quique)&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Embedded%20%C2%B7%20Real-Time%20%C2%B7%20IoT%20%C2%B7%20Edge%20AI&descSize=16&descAlignY=58" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0e4d64,100:00b4d8&height=180&section=header&text=Quique%20Sanz%20L%C3%B3pez&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Embedded%20%C2%B7%20Real-Time%20%C2%B7%20IoT%20%C2%B7%20Edge%20AI&descSize=16&descAlignY=58" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=00B4D8&center=true&vCenter=true&width=620&lines=Electronic+Engineer+%7C+Embedded+Systems;Bare-metal+%E2%86%92+RTOS+%E2%86%92+Hypervisors;RISC-V+%C2%B7+ESP32+%C2%B7+FreeRTOS+%C2%B7+Zephyr;Making+hardware+talk+to+each+other" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=00B4D8&center=true&vCenter=true&width=720&lines=Electronic+Engineer+%C2%B7+Embedded+Systems;Bare-metal+%E2%86%92+RTOS+%E2%86%92+Hypervisors;RISC-V+%C2%B7+ESP32+%C2%B7+FreeRTOS+%C2%B7+Zephyr;Making+hardware+talk+to+each+other" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/TU-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://TU-PORTFOLIO"><img src="https://img.shields.io/badge/Portfolio-00B4D8?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-<a href="mailto:TU-EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/enrique-sanz-l%C3%B3pez-2423a8346/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://enriquesl1102.github.io/PortfolioPersonalRPG/"><img src="https://img.shields.io/badge/Portfolio-00B4D8?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 <img src="https://komarev.com/ghpvc/?username=enriquesl1102&style=for-the-badge&color=0e4d64&label=PROFILE+VIEWS"/>
 
 </div>
@@ -35,8 +34,8 @@ typedef struct {
 } engineer_t;
 
 static const engineer_t quique = {
-    .name      = "Enrique (Quique)",
-    .location  = "Valencia, Spain 🇪🇸",
+    .name      = "Quique Sanz López",
+    .location  = "Valencia, Spain",
     .role      = "Software Developer @ Ainia — Computer Vision & Remote Sensing",
     .degree    = "B.Eng. Electronic Engineering — Embedded Systems Computing",
     .focus     = { "Embedded C", "RTOS", "IoT", "Edge AI" },
@@ -99,18 +98,18 @@ Processed **~60,000** hyperspectral TIFFs from a Cubert Ultris X20P for Pix4Dmap
 <tr>
 <td width="50%" valign="top">
 
-#### 🎯 OpenCV object tracker
-Webcam tracker with **Kalman filtering**, HSV colour detection and a velocity logger plotted with matplotlib.
+#### 🤖 [Robot on Cora Z7](https://github.com/enriquesl1102/Robot_Cora_Z7_STR)
+Real-time robot control on a **Digilent Cora Z7** (Zynq-7000: ARM + FPGA), built for the *Real-Time Systems* course with the Xilinx toolchain.
 
-`Python` `OpenCV` `Kalman`
+`C` `Zynq-7000` `FPGA` `Vitis` `Tcl`
 
 </td>
 <td width="50%" valign="top">
 
-#### 📂 [CopyFileMap](https://github.com/enriquesl1102/CopyFileMap)
-Stateful **multithreaded** file-copy utility in modern C++ with OpenCV integration and JSON state persistence.
+#### 🖼️ [PythonVisualUI](https://github.com/enriquesl1102/RegionOfInterest-ROI-_Selector)
+Desktop app to view and annotate images: ROI selection by drag, cursor-centred zoom and pan, OpenCV processing.
 
-`C++17` `Multithreading` `JSON`
+`Python` `PySide6` `OpenCV`
 
 </td>
 </tr>
@@ -122,9 +121,12 @@ Stateful **multithreaded** file-copy utility in modern C++ with OpenCV integrati
 
 | Project | What it is | Stack |
 |---|---|---|
-| [PythonVisualUI](https://github.com/enriquesl1102/PythonVisualUI) | Desktop image-annotation tool | PySide6 · OpenCV |
-| [EmailSenderApp](https://github.com/enriquesl1102/EmailSenderApp) | Email notification system | C# · ASP.NET Core |
+| [Portfolio Adventure](https://enriquesl1102.github.io/PortfolioPersonalRPG/) | Retro-console interactive portfolio ([code](https://github.com/enriquesl1102/PortfolioPersonalRPG)) | React · Vite · Framer Motion |
+| [AppDomusAI](https://github.com/enriquesl1102/AppDomusAI) | Software side of DomusAI | Python |
+| [EmailSenderCS](https://github.com/enriquesl1102/EmailSenderCS) | Email notification system | C# · ASP.NET Core |
 | Cormarí web app | Full-stack app for a coffee & brunch spot | React · Vite · FastAPI · PostgreSQL |
+| OpenCV tracker | Webcam tracker with Kalman filter & HSV detection | Python · OpenCV |
+| CopyFileMap | Multithreaded stateful file-copy utility | C++17 · JSON |
 
 </details>
 
@@ -173,13 +175,13 @@ Stateful **multithreaded** file-copy utility in modern C++ with OpenCV integrati
 ### 🗺️ 2026 → 2027 roadmap
 
 ```text
-[████████████████████] Electronic Engineering degree          ✔ done
-[████████████████████] Hypervisor / RISC-V thesis (FentISS)   ✔ done
-[██████████░░░░░░░░░░] Nordic Dev Academy (nRF / BLE)          in progress
-[██████░░░░░░░░░░░░░░] Zephyr RTOS certification               in progress
-[███░░░░░░░░░░░░░░░░░] Robot swarm on RTOS + voice commands    building 🔨
-[░░░░░░░░░░░░░░░░░░░░] Mixed-criticality project in Ada/SPARK next
-[░░░░░░░░░░░░░░░░░░░░] FPGA / VHDL                             later
+[####################] Electronic Engineering degree          ✔ done
+[####################] Hypervisor / RISC-V thesis (FentISS)   ✔ done
+[##########----------] Nordic Dev Academy (nRF / BLE)          in progress
+[######--------------] Zephyr RTOS certification               in progress
+[###-----------------] Robot swarm on RTOS + voice commands    building 🔨
+[--------------------] Mixed-criticality project in Ada/SPARK next
+[--------------------] FPGA / VHDL                             later
 ```
 
 ---
@@ -188,12 +190,10 @@ Stateful **multithreaded** file-copy utility in modern C++ with OpenCV integrati
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=enriquesl1102&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=enriquesl1102&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=enriquesl1102&theme=tokyonight" width="100%"/>
 
-<img src="https://streak-stats.demolab.com?user=enriquesl1102&theme=tokyonight&hide_border=true"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=enriquesl1102&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=enriquesl1102&theme=tokyonight" width="49%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=enriquesl1102&theme=tokyonight" width="49%"/>
 
 </div>
 
